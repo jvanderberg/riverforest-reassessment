@@ -1,0 +1,39 @@
+{
+	"_comment": "Cook County Assessor 3-digit property class → description. Hand-curated from https://www.cookcountyassessoril.gov/classifications-real-property . Specific residential codes are listed; anything not found falls back to the major-class label in `_major` (keyed by first digit), then to 'Class NNN'. Changes rarely; safe to commit.",
+	"_major": {
+		"0": "Exempt / non-taxable",
+		"1": "Vacant land",
+		"2": "Residential",
+		"3": "Multi-family apartments (7+ units)",
+		"4": "Not-for-profit",
+		"5": "Commercial",
+		"6": "Industrial",
+		"7": "Industrial (incentive)",
+		"8": "Commercial (incentive)",
+		"9": "Multi-family (incentive)"
+	},
+	"codes": {
+		"100": "Vacant land",
+		"190": "Vacant land under common ownership",
+		"201": "Residential garage",
+		"202": "One story residence, any age, up to 999 sq. ft.",
+		"203": "One story residence, any age, 1,000 to 1,800 sq. ft.",
+		"204": "One story residence, any age, 1,801 to 2,500 sq. ft.",
+		"205": "Two or more story residence, over 62 years, up to 2,200 sq. ft.",
+		"206": "Two or more story residence, over 62 years, 2,201 to 4,999 sq. ft.",
+		"207": "Two or more story residence, up to 62 years, up to 2,000 sq. ft.",
+		"208": "Two or more story residence, up to 62 years, 2,001 to 3,800 sq. ft.",
+		"209": "Two or more story residence, up to 62 years, 3,801 to 4,999 sq. ft.",
+		"210": "Old style row house, over 62 years",
+		"211": "Two-to-six apartments, over 62 years",
+		"212": "Two-to-six apartments, up to 62 years",
+		"234": "Split-level residence, any age, any size",
+		"241": "Vacant land under common ownership with adjacent residence",
+		"278": "Two or more story residence, up to 62 years, 5,000+ sq. ft.",
+		"290": "Minor improvement on residential land",
+		"295": "Individually owned townhome or row house, up to 62 years",
+		"299": "Residential condominium unit",
+		"EX": "Exempt property",
+		"RR": "Railroad property"
+	}
+}

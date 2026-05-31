@@ -1,0 +1,22 @@
+node_modules
+dist
+*.local
+.DS_Store
+*.swp
+*~
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Regenerable verification screenshots (run `node test/boot.smoke.mjs`)
+test/screenshots/
+
+# Build-time SQLite cache (never deployed). Small datasets skip it, but keep
+# the rule so a future cache file never lands in the bundle.
+extract/cache/
+*.sqlite
+*.sqlite3
+
+# Playwright
+test-results
+playwright-report

@@ -1,0 +1,52 @@
+{
+  "jurisdiction": "River Forest",
+  "reassessmentYear": 2026,
+  "priorYear": 2025,
+  "generatedAt": "2026-05-31T00:01:08.057Z",
+  "recordCount": 4534,
+  "mappableCount": 4448,
+  "placement": {
+    "direct": 2926,
+    "parent": 1068,
+    "address": 171,
+    "none": 369
+  },
+  "polygonCount": 3393,
+  "sources": {
+    "assessed": {
+      "name": "Cook County Assessor — Assessed Values",
+      "url": "https://datacatalog.cookcountyil.gov/d/uzyt-m557",
+      "dataset": "uzyt-m557",
+      "rowCount": 4534,
+      "license": "Cook County open data — public domain"
+    },
+    "addresses": {
+      "name": "Cook County Assessor — Parcel Addresses",
+      "url": "https://datacatalog.cookcountyil.gov/d/3723-97qp",
+      "dataset": "3723-97qp",
+      "rowCount": 4533,
+      "license": "Cook County open data — public domain"
+    },
+    "points": {
+      "name": "Cook County — Address Points",
+      "url": "https://datacatalog.cookcountyil.gov/d/78yw-iddh",
+      "dataset": "78yw-iddh",
+      "rowCount": 3102,
+      "license": "Cook County GIS — attribution required"
+    },
+    "parcels": {
+      "name": "Cook County GIS — Parcel 2022 polygons",
+      "url": "https://gis.cookcountyil.gov/hosting/rest/services/Hosted/Parcel_2022/FeatureServer/0",
+      "dataset": "Parcel_2022/0",
+      "rowCount": 3393,
+      "license": "Cook County GIS — attribution required"
+    },
+    "boundary": {
+      "name": "Cook County GIS — Municipality boundary",
+      "url": "https://gis.cookcountyil.gov/hosting/rest/services/cookviewer_political_boundaries/MapServer/64",
+      "dataset": "cookviewer_political_boundaries/64",
+      "rowCount": 1,
+      "license": "Cook County GIS — attribution required"
+    }
+  }
+}
